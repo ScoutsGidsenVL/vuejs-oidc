@@ -1,4 +1,4 @@
-# inuits-vuejs-oidc
+# vuejs-oidc
 
 ### Version
 
